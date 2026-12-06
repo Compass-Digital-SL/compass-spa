@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Stillhouse — Spa &amp; Wellness · A Compass Digital concept</title>
+  <meta name="description" content="The Stillhouse is a fictional spa and wellness concept by Compass Digital: botanical treatments, quiet rituals and an appointment request you can send in a few steps.">
+  <meta name="theme-color" content="#F5F2EA">
+  <meta property="og:title" content="The Stillhouse — Spa &amp; Wellness (concept)">
+  <meta property="og:description" content="A quieter kind of luxury. A fictional spa and wellness concept by Compass Digital.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@1,400;1,500&family=Marcellus&family=Mulish:wght@300;400;500;600;700&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-800.webp" imagesrcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" imagesizes="(max-width: 820px) 100vw, 46vw">
+  <link rel="stylesheet" href="style.css?v=1">
+  <script>
+    (function () {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduce) {
+        document.documentElement.classList.add('js-motion');
+        setTimeout(function () { if (!window.gsap) document.documentElement.classList.remove('js-motion'); }, 3500);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Botanical line drawings, reused across the page -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="b-sprig" viewBox="0 -10 120 250"><path d="M60 236 C 64 180, 52 120, 62 8 M61 206 C 47.8 208.8 31.8 200.7 26.4 186 C 41.8 183.3 56.8 193.2 61 206 M61 206 L 31.6 189 M59 178 C 63.4 164.6 79.2 154.2 95.4 157 C 89.7 172.4 72.8 180.9 59 178 M59 178 L 89.9 160.2 M57 148 C 42.8 152.3 24.4 145 17.1 129.4 C 33.7 125 51.2 134.4 57 148 M57 148 L 23.1 132.2 M58 118 C 63.5 105 80.2 96.1 96.1 100.3 C 89.1 115.1 71.5 122.1 58 118 M58 118 L 90.4 102.9 M60 88 C 47.5 90.7 32.2 82.9 27.1 69 C 41.7 66.5 56 75.8 60 88 M60 88 L 32 71.9 M61 60 C 63.6 48.9 75.6 39.4 88.9 40.5 C 85.4 53.3 72.4 61.4 61 60 M61 60 L 84.7 43.4 M62 36 C 52.7 37.1 41.9 30.5 39.1 19.9 C 50 19 59.9 26.8 62 36 M62 36 L 42.5 22.3 M62 16 C 58.1 9.7 59.3 -0.1 65.8 -5.7 C 70.1 1.8 67.8 11.4 62 16 M62 16 L 65.2 -2.4"/></symbol>
+    <symbol id="b-leaf" viewBox="0 0 120 200"><path d="M60 196 C 14 150, 8 70, 60 6 C 112 70, 106 150, 60 196 Z M60 196 L 60 18 M60 172 Q 49.2 164 38.4 150 M60 172 Q 70.8 164 81.6 150 M60 147 Q 44.6 139 29.1 125 M60 147 Q 75.4 139 90.9 125 M60 122 Q 43 114 26 100 M60 122 Q 77 114 94 100 M60 97 Q 44.8 89 29.6 75 M60 97 Q 75.2 89 90.4 75 M60 72 Q 49.7 64 39.4 50 M60 72 Q 70.3 64 80.6 50 M60 47 Q 56 39 52 25 M60 47 Q 64 39 68 25"/></symbol>
+    <symbol id="b-reeds" viewBox="0 -8 120 248"><path d="M60 236 C 58 150, 44 70, 30 18 M30 18 Q 31 6.3 24.3 -3.2 Q 23.3 8.4 30 18 M66 236 C 70 160, 84 96, 98 40 M98 40 Q 104.5 30.3 103.3 18.7 Q 96.8 28.4 98 40 M63 236 C 62 170, 62 110, 64 60 M64 60 Q 68.4 49.2 64.9 38 Q 60.4 48.8 64 60 M61 200 Q 45.5 196 30 170 M64 190 Q 80 186 96 150"/></symbol>
+    <symbol id="b-fern" viewBox="0 0 200 200"><path d="M24 184 Q 78 120 176 26 M42.4 162.8 Q 52.2 167.1 60.1 162.9 M42.4 162.8 Q 36.9 153.5 43.4 148.1 M50.1 154.1 Q 64.7 160.8 76.5 154.5 M50.1 154.1 Q 42 140.3 51.8 132.3 M58.2 145.2 Q 77 154 92.4 146.1 M58.2 145.2 Q 47.9 127.2 60.7 117 M66.6 136.1 Q 89 146.8 107.5 137.4 M66.6 136.1 Q 54.4 114.6 69.8 102.4 M75.4 126.8 Q 100.5 138.9 121.4 128.6 M75.4 126.8 Q 61.8 102.4 79.3 88.8 M84.5 117.2 Q 111.4 130.5 134 119.5 M84.5 117.2 Q 70 90.9 89 76.4 M93.9 107.4 Q 121.6 121.3 145.2 110 M93.9 107.4 Q 79.2 80.1 98.9 65.3 M103.7 97.4 Q 131.2 111.3 154.7 100.3 M103.7 97.4 Q 89.2 70.2 109 55.5 M113.8 87.1 Q 140.1 100.6 162.7 90.2 M113.8 87.1 Q 100 61 119.1 47 M124.2 76.6 Q 148.3 89.2 169.2 79.7 M124.2 76.6 Q 111.7 52.5 129.4 39.8 M135 65.9 Q 156.1 77 174.5 68.8 M135 65.9 Q 124.1 44.7 139.7 33.7 M146.1 55 Q 163.4 64.2 178.6 57.5 M146.1 55 Q 137.3 37.5 150.2 28.4 M157.6 43.8 Q 170.5 50.7 182 45.8 M157.6 43.8 Q 151 30.6 160.7 23.9"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 40 40"><path d="M9 34V17a11 11 0 0 1 22 0v17M4 34h32M20 30c-4-3-5-8-1-13 4 5 3 10 1 13Zm0 0v4"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <a class="wordmark" href="#top" aria-label="The Stillhouse — Spa and Wellness, back to top">
+        <svg class="wordmark__mark" aria-hidden="true"><use href="#i-mark"/></svg>
+        <span class="wordmark__text"><span class="wordmark__the">The</span> Stillhouse<span class="wordmark__sub">Spa &amp; Wellness</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#treatments">Treatments</a></li>
+          <li><a href="#rituals">Rituals</a></li>
+          <li><a href="#space">The Space</a></li>
+          <li><a href="#people">Therapists</a></li>
+          <li><a href="#notes">Notes</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small header-book" href="#booking">Book</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-toggle__label">Menu</span><span class="menu-toggle__lines" aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Mobile">
+      <ol class="menu__list">
+        <li><a href="#philosophy"><span>i</span>Philosophy</a></li>
+        <li><a href="#treatments"><span>ii</span>Treatments</a></li>
+        <li><a href="#experience"><span>iii</span>The Experience</a></li>
+        <li><a href="#booking"><span>iv</span>Book</a></li>
+        <li><a href="#rituals"><span>v</span>Rituals</a></li>
+        <li><a href="#people"><span>vi</span>Therapists</a></li>
+        <li><a href="#space"><span>vii</span>The Space</a></li>
+        <li><a href="#notes"><span>viii</span>Wellness Notes</a></li>
+        <li><a href="#faq"><span>ix</span>FAQ</a></li>
+      </ol>
+    </nav>
+    <p class="menu__note">A fictional spa concept by Compass Digital.</p>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow hero__eyebrow" data-hero><span class="eyebrow__rule" aria-hidden="true"></span>A Concept in Wellness</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line" data-hero>Make Space</span>
+          <span class="line" data-hero>for <em>Yourself.</em></span>
+        </h1>
+        <p class="hero__lede" data-hero>A quieter kind of luxury. Thoughtful treatments and restorative rituals designed around the art of slowing down.</p>
+        <div class="hero__ctas" data-hero>
+          <a class="btn" href="#booking">Book Your Experience <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="link" href="#treatments">Explore Treatments</a>
+        </div>
+        <a class="scroll-cue" href="#philosophy" data-hero><span class="scroll-cue__line" aria-hidden="true"></span>Scroll</a>
+      </div>
+      <div class="hero__visual">
+        <svg class="botanic hero__fern" aria-hidden="true"><use href="#b-fern"/></svg>
+        <figure class="hero__main" data-hero-img>
+          <img src="assets/img/hero-800.webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 46vw" width="800" height="1200" alt="Square stepping stones crossing still water between white walls, trailing plants and bamboo in soft morning light." fetchpriority="high">
+        </figure>
+        <figure class="hero__inset" data-hero-img>
+          <img src="assets/img/hero-inset-800.webp" srcset="assets/img/hero-inset-800.webp 800w, assets/img/hero-inset-1600.webp 1600w" sizes="(max-width: 820px) 40vw, 17vw" width="800" height="1200" alt="A forested valley seen from a window beside an open book and a dark bath." decoding="async">
+        </figure>
+        <p class="hero__caption"><em>fig. i</em> Stillness, water and green. Illustrative photography.</p>
+      </div>
+    </section>
+
+    <!-- ============ PHILOSOPHY ============ -->
+    <section class="philosophy section" id="philosophy" aria-labelledby="philosophy-title">
+      <p class="mark" data-reveal><span class="mark__num">i</span><span class="mark__rule" aria-hidden="true"></span>The Philosophy</p>
+      <h2 class="statement" id="philosophy-title" data-reveal>Wellness is not a luxury. It is a way to <em>return to yourself.</em></h2>
+      <div class="philosophy__grid">
+        <figure class="philosophy__img blob" data-reveal-img>
+          <img src="assets/img/intro-800.webp" srcset="assets/img/intro-800.webp 800w, assets/img/intro-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 42vw" width="800" height="533" alt="A small courtyard with a single tree, a shallow pool and hanging greenery against timber screens." loading="lazy" decoding="async">
+        </figure>
+        <div class="philosophy__body">
+          <p class="lead" data-reveal>The Stillhouse is imagined as a small, quiet house of care: a place where nothing is rushed, where a treatment begins with a conversation and ends with time to sit still before you step back outside.</p>
+          <ol class="principles">
+            <li data-reveal><span class="principles__n">01</span><h3>Intentional treatments</h3><p>Fewer, better things, each with a clear purpose and an unhurried pace.</p></li>
+            <li data-reveal><span class="principles__n">02</span><h3>A peaceful environment</h3><p>Natural materials, soft light and as little noise as possible.</p></li>
+            <li data-reveal><span class="principles__n">03</span><h3>Individual attention</h3><p>Your preferences shape the session, from pressure to scent.</p></li>
+            <li data-reveal><span class="principles__n">04</span><h3>Thoughtful rituals</h3><p>Small, repeatable moments: warm towels, tea, a quiet pause.</p></li>
+            <li data-reveal><span class="principles__n">05</span><h3>Time to disconnect</h3><p>Phones away, nothing to decide, nowhere else to be.</p></li>
+            <li data-reveal><span class="principles__n">06</span><h3>A sense of calm</h3><p>The feeling we hope you carry home, long after you leave.</p></li>
+          </ol>
+        </div>
+      </div>
+      <svg class="botanic philosophy__sprig" aria-hidden="true"><use href="#b-sprig"/></svg>
+    </section>
+
+    <!-- ============ TREATMENTS ============ -->
+    <section class="treatments section" id="treatments" aria-labelledby="treatments-title">
+      <div class="section-head">
+        <p class="mark" data-reveal><span class="mark__num">ii</span><span class="mark__rule" aria-hidden="true"></span>The Treatment Collection</p>
+        <h2 class="h2" id="treatments-title" data-reveal>Treatments, chosen <em>with care.</em></h2>
+        <p class="section-head__lede" data-reveal>Fourteen treatments in three chapters. Durations are illustrative for this concept, and pricing is left for the spa to set. Open any treatment for more detail, or add it straight to your request.</p>
+      </div>
+
+        <div class="tr-group" aria-labelledby="group-massage">
+          <header class="tr-group__head" data-reveal>
+            <p class="tr-group__num">i.</p>
+            <h3 id="group-massage">Massage &amp; Body</h3>
+            <p>Hands, warmth and rhythm. Six treatments for the body, from the gentlest to the firmest.</p>
+            <svg class="botanic tr-group__bot" aria-hidden="true"><use href="#b-sprig"/></svg>
+          </header>
+          <div class="tr-grid tr-grid--massage">
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="relaxation-massage" aria-label="View details: Relaxation Massage">
+                <img src="assets/img/t-relaxation-800.webp" srcset="assets/img/t-relaxation-800.webp 800w, assets/img/t-relaxation-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 34vw" width="800" height="1200" alt="A therapist’s hands moving slowly across a guest’s back on a white treatment bed." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 60 min <span>illustrative</span></p>
+                <h4 class="tr__name">Relaxation Massage</h4>
+                <p class="tr__desc">Long, unhurried strokes and a steady rhythm, for when the aim is simply to let go.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="relaxation-massage">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Relaxation Massage">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="deep-tissue" aria-label="View details: Deep Tissue Massage">
+                <img src="assets/img/t-deep-tissue-800.webp" srcset="assets/img/t-deep-tissue-800.webp 800w, assets/img/t-deep-tissue-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 34vw" width="800" height="1200" alt="Close view of hands working firmly across a person’s shoulder blade." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 60 min <span>illustrative</span></p>
+                <h4 class="tr__name">Deep Tissue Massage</h4>
+                <p class="tr__desc">Slower, firmer work on areas that feel tight, with pressure agreed before you begin.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="deep-tissue">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Deep Tissue Massage">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="aromatherapy-massage" aria-label="View details: Aromatherapy Massage">
+                <img src="assets/img/t-aromatherapy-800.webp" srcset="assets/img/t-aromatherapy-800.webp 800w, assets/img/t-aromatherapy-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 34vw" width="800" height="533" alt="A therapist pouring oil into their hands beside a guest lying on a towel." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 75 min <span>illustrative</span></p>
+                <h4 class="tr__name">Aromatherapy Massage</h4>
+                <p class="tr__desc">A flowing massage with a botanical oil you choose together before the treatment.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="aromatherapy-massage">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Aromatherapy Massage">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="hot-stone-massage" aria-label="View details: Hot Stone Massage">
+                <img src="assets/img/t-hot-stone-800.webp" srcset="assets/img/t-hot-stone-800.webp 800w, assets/img/t-hot-stone-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 34vw" width="800" height="1067" alt="Dark smooth stones placed along a guest’s back in a warmly lit treatment room." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 75 min <span>illustrative</span></p>
+                <h4 class="tr__name">Hot Stone Massage</h4>
+                <p class="tr__desc">Smooth, warmed stones used alongside the hands, guided by what feels comfortable.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="hot-stone-massage">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Hot Stone Massage">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="body-scrub" aria-label="View details: Body Scrub">
+                <img src="assets/img/t-body-scrub-800.webp" srcset="assets/img/t-body-scrub-800.webp 800w, assets/img/t-body-scrub-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 34vw" width="800" height="1067" alt="Coarse salt in a wooden bowl with dried flowers and linen on a timber table." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 45 min <span>illustrative</span></p>
+                <h4 class="tr__name">Body Scrub</h4>
+                <p class="tr__desc">A mineral and botanical exfoliation, followed by a warm rinse and a light oil.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="body-scrub">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Body Scrub">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="body-wrap" aria-label="View details: Body Wrap">
+                <img src="assets/img/t-body-wrap-800.webp" srcset="assets/img/t-body-wrap-800.webp 800w, assets/img/t-body-wrap-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 34vw" width="800" height="533" alt="A soft rolled towel beside dried thistle flowers." style="object-position: 28% 50%" loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 60 min <span>illustrative</span></p>
+                <h4 class="tr__name">Body Wrap</h4>
+                <p class="tr__desc">A nourishing balm, then a rest wrapped in warm linen, finished with a light massage.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="body-wrap">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Body Wrap">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="tr-group" aria-labelledby="group-facial">
+          <header class="tr-group__head" data-reveal>
+            <p class="tr-group__num">ii.</p>
+            <h3 id="group-facial">Facial Rituals</h3>
+            <p>Unhurried care for the face, adapted to how your skin feels on the day.</p>
+            <svg class="botanic tr-group__bot" aria-hidden="true"><use href="#b-leaf"/></svg>
+          </header>
+          <div class="tr-grid tr-grid--facial">
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="signature-facial" aria-label="View details: The Signature Facial">
+                <img src="assets/img/t-signature-facial-800.webp" srcset="assets/img/t-signature-facial-800.webp 800w, assets/img/t-signature-facial-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw" width="800" height="1200" alt="A guest resting with a cream mask while a gloved hand applies treatment." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 60 min <span>illustrative</span></p>
+                <h4 class="tr__name">The Signature Facial</h4>
+                <p class="tr__desc">Cleanse, mask and a slow facial massage, adapted to how your skin feels on the day.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="signature-facial">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="The Signature Facial">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="hydrating-facial" aria-label="View details: Hydrating Facial">
+                <img src="assets/img/t-hydrating-facial-800.webp" srcset="assets/img/t-hydrating-facial-800.webp 800w, assets/img/t-hydrating-facial-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw" width="800" height="1200" alt="A therapist gently lifting a soft lilac gel mask from a resting guest’s face." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 50 min <span>illustrative</span></p>
+                <h4 class="tr__name">Hydrating Facial</h4>
+                <p class="tr__desc">Layers of gentle, moisture-focused care for skin that feels tight or tired.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="hydrating-facial">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Hydrating Facial">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="botanical-facial" aria-label="View details: Botanical Facial">
+                <img src="assets/img/t-botanical-facial-800.webp" srcset="assets/img/t-botanical-facial-800.webp 800w, assets/img/t-botanical-facial-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw" width="800" height="1083" alt="A guest wrapped in a towel with cucumber slices and a small daisy." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 45 min <span>illustrative</span></p>
+                <h4 class="tr__name">Botanical Facial</h4>
+                <p class="tr__desc">Plant-based products and cool compresses for a fresh, unfussy treatment.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="botanical-facial">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Botanical Facial">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="facial-massage" aria-label="View details: Facial Massage">
+                <img src="assets/img/t-facial-massage-800.webp" srcset="assets/img/t-facial-massage-800.webp 800w, assets/img/t-facial-massage-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw" width="800" height="1200" alt="A therapist’s fingertips resting on a guest’s temples." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 30 min <span>illustrative</span></p>
+                <h4 class="tr__name">Facial Massage</h4>
+                <p class="tr__desc">A quiet half hour of face, scalp and neck massage, with nothing to think about.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="facial-massage">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Facial Massage">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="tr-group" aria-labelledby="group-wellness">
+          <header class="tr-group__head" data-reveal>
+            <p class="tr-group__num">iii.</p>
+            <h3 id="group-wellness">Wellness Experiences</h3>
+            <p>Longer, combined sessions, for two people or simply for more time.</p>
+            <svg class="botanic tr-group__bot" aria-hidden="true"><use href="#b-reeds"/></svg>
+          </header>
+          <div class="tr-grid tr-grid--wellness">
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="couples-experience" aria-label="View details: Couples Experience">
+                <img src="assets/img/t-couples-800.webp" srcset="assets/img/t-couples-800.webp 800w, assets/img/t-couples-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 46vw" width="800" height="579" alt="Two guests lying head to head on towels among green leaves." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 90 min <span>illustrative</span></p>
+                <h4 class="tr__name">Couples Experience</h4>
+                <p class="tr__desc">Side-by-side treatments for two, chosen together or separately.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="couples-experience">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Couples Experience">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="full-body-ritual" aria-label="View details: Full Body Ritual">
+                <img src="assets/img/t-full-body-800.webp" srcset="assets/img/t-full-body-800.webp 800w, assets/img/t-full-body-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 46vw" width="800" height="533" alt="Two hands pressing warm herbal compresses across a guest’s back." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 120 min <span>illustrative</span></p>
+                <h4 class="tr__name">Full Body Ritual</h4>
+                <p class="tr__desc">Herbal compresses, massage and time to rest afterwards, in one unhurried sequence.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="full-body-ritual">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Full Body Ritual">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="relaxation-package" aria-label="View details: Relaxation Package">
+                <img src="assets/img/t-relaxation-package-800.webp" srcset="assets/img/t-relaxation-package-800.webp 800w, assets/img/t-relaxation-package-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 46vw" width="800" height="518" alt="A guest resting in very dim, warm candlelight." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 105 min <span>illustrative</span></p>
+                <h4 class="tr__name">Relaxation Package</h4>
+                <p class="tr__desc">A massage and facial pairing for an afternoon set aside for rest.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="relaxation-package">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Relaxation Package">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+            <article class="tr" data-reveal>
+              <button class="tr__media" type="button" data-open-treatment="private-session" aria-label="View details: Private Wellness Session">
+                <img src="assets/img/t-private-session-800.webp" srcset="assets/img/t-private-session-800.webp 800w, assets/img/t-private-session-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 46vw" width="800" height="1200" alt="Hands resting gently on a guest’s back in soft daylight." loading="lazy" decoding="async">
+              </button>
+              <div class="tr__body">
+                <p class="tr__meta">c. 90 min <span>illustrative</span></p>
+                <h4 class="tr__name">Private Wellness Session</h4>
+                <p class="tr__desc">Time built around you: talk through what you would like and the session is shaped from there.</p>
+                <div class="tr__actions">
+                  <button class="link link--small" type="button" data-open-treatment="private-session">View Treatment</button>
+                  <a class="btn btn--ghost btn--small" href="#booking" data-book-treatment="Private Wellness Session">Book This Treatment</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      <p class="fineprint treatments__note" data-reveal>Treatment descriptions and durations are illustrative examples for a fictional spa concept. They are not prices, guarantees or medical advice.</p>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="experience__banner">
+        <figure class="experience__bg" data-parallax>
+          <img src="assets/img/exp-courtyard-1200.webp" srcset="assets/img/exp-courtyard-1200.webp 1200w, assets/img/exp-courtyard-2400.webp 2400w" sizes="100vw" width="1200" height="1800" alt="A sand-coloured courtyard of rounded arches and palms, reflected in a still dark pool." loading="lazy" decoding="async">
+        </figure>
+        <div class="experience__panel" data-reveal>
+          <p class="mark"><span class="mark__num">iii</span><span class="mark__rule" aria-hidden="true"></span>The Experience</p>
+          <h2 class="h2" id="experience-title">A space designed to let the outside world <em>fall away.</em></h2>
+          <p>The Stillhouse is imagined around three quiet elements: stone and timber underfoot, light that changes slowly through the day, and the sound of water somewhere nearby.</p>
+        </div>
+      </div>
+      <div class="experience__grid">
+        <figure class="exp exp--room" data-reveal-img>
+          <img src="assets/img/exp-room-800.webp" srcset="assets/img/exp-room-800.webp 800w, assets/img/exp-room-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 58vw" width="800" height="450" alt="A calm treatment room with timber-lined walls, a low bed, rounded chairs and a single plant." loading="lazy" decoding="async">
+          <figcaption><span>01</span> Stone &amp; timber. Rooms finished in natural, tactile materials.</figcaption>
+        </figure>
+        <figure class="exp exp--lounge" data-reveal-img>
+          <img src="assets/img/exp-lounge-800.webp" srcset="assets/img/exp-lounge-800.webp 800w, assets/img/exp-lounge-1600.webp 1600w" sizes="(max-width: 820px) 70vw, 30vw" width="800" height="1200" alt="A sunlit lounge with white cushioned seating, stone walls and tall windows." loading="lazy" decoding="async">
+          <figcaption><span>02</span> Light. Somewhere to sit afterwards, with nothing to do.</figcaption>
+        </figure>
+        <figure class="exp exp--bath" data-reveal-img>
+          <img src="assets/img/exp-bath-800.webp" srcset="assets/img/exp-bath-800.webp 800w, assets/img/exp-bath-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 40vw" width="800" height="533" alt="A pale stone bathtub on a pebble floor beside a potted palm and textured plaster walls." loading="lazy" decoding="async">
+          <figcaption><span>03</span> Water. Warmth, steam and the sound of it.</figcaption>
+        </figure>
+        <div class="exp__text" data-reveal>
+          <p>Every detail is chosen to lower the volume: warm towels, soft robes, botanical oils, a pot of tea, and enough time between appointments that nobody is hurried along.</p>
+          <p class="fineprint">Photography is illustrative of the atmosphere this concept imagines. It does not show a real venue or its facilities.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="booking section" id="booking" aria-labelledby="booking-title">
+      <div class="section-head section-head--center">
+        <p class="mark" data-reveal><span class="mark__num">iv</span><span class="mark__rule" aria-hidden="true"></span>Appointment Request</p>
+        <h2 class="h2" id="booking-title" data-reveal>Your time <em>begins here.</em></h2>
+        <p class="section-head__lede" data-reveal>Choose the experience that feels right, then request a time that works for you.</p>
+      </div>
+
+      <div class="booker" id="booker">
+        <aside class="itinerary" aria-labelledby="itinerary-title">
+          <p class="itinerary__eyebrow">Your request</p>
+          <h3 class="itinerary__title" id="itinerary-title">So far</h3>
+          <dl class="itinerary__list" id="itinerary">
+            <div><dt>Treatment</dt><dd data-it="treatment">Not chosen yet</dd></div>
+            <div data-it-row="ritual" hidden><dt>Ritual</dt><dd data-it="ritual"></dd></div>
+            <div><dt>Experience</dt><dd data-it="experience">Not chosen yet</dd></div>
+            <div><dt>Therapist</dt><dd data-it="therapist">Not chosen yet</dd></div>
+            <div><dt>Preferred date</dt><dd data-it="date">Not chosen yet</dd></div>
+            <div><dt>Preferred time</dt><dd data-it="time">Not chosen yet</dd></div>
+          </dl>
+          <p class="itinerary__note">Everything here is a preference. The spa confirms appointments after reviewing your request.</p>
+          <svg class="botanic itinerary__bot" aria-hidden="true"><use href="#b-reeds"/></svg>
+        </aside>
+
+        <div class="booker__main">
+          <nav class="steps" aria-label="Request steps">
+            <ol class="steps__list" id="steps">
+              <li><button type="button" data-goto="0"><span>01</span>Treatment</button></li>
+              <li><button type="button" data-goto="1"><span>02</span>Experience</button></li>
+              <li><button type="button" data-goto="2"><span>03</span>Therapist</button></li>
+              <li><button type="button" data-goto="3"><span>04</span>Date</button></li>
+              <li><button type="button" data-goto="4"><span>05</span>Time</button></li>
+              <li><button type="button" data-goto="5"><span>06</span>Details</button></li>
+              <li><button type="button" data-goto="6"><span>07</span>Review</button></li>
+              <li><span class="steps__last" id="step-request"><span>08</span>Request</span></li>
+            </ol>
+            <div class="steps__meter" aria-hidden="true"><span id="meter-fill"></span></div>
+          </nav>
+          <p class="sr-only" id="step-announcer" aria-live="polite"></p>
+
+          <form class="booking-form" id="booking-form" novalidate>
+            <input type="hidden" name="ritual" id="f-ritual" value="">
+
+            <fieldset class="step" data-step="0">
+              <legend class="step__title"><span>01</span>Select a treatment</legend>
+              <div class="ritual-banner" id="ritual-banner" hidden>
+                <p>Requesting the <b id="ritual-banner-name"></b> ritual (a concept experience). Its lead treatment is selected below.</p>
+                <button class="link link--small" type="button" id="ritual-remove">Remove ritual</button>
+              </div>
+
+            <p class="opt-group" id="og-massage">Massage &amp; Body</p>
+            <div class="opts opts--treat" role="presentation">
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Relaxation Massage"><span class="opt__img"><img src="assets/img/t-relaxation-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Relaxation Massage</span><span class="opt__meta">c. 60 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Deep Tissue Massage"><span class="opt__img"><img src="assets/img/t-deep-tissue-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Deep Tissue Massage</span><span class="opt__meta">c. 60 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Aromatherapy Massage"><span class="opt__img"><img src="assets/img/t-aromatherapy-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Aromatherapy Massage</span><span class="opt__meta">c. 75 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Hot Stone Massage"><span class="opt__img"><img src="assets/img/t-hot-stone-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Hot Stone Massage</span><span class="opt__meta">c. 75 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Body Scrub"><span class="opt__img"><img src="assets/img/t-body-scrub-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Body Scrub</span><span class="opt__meta">c. 45 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Body Wrap"><span class="opt__img"><img src="assets/img/t-body-wrap-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Body Wrap</span><span class="opt__meta">c. 60 min · illustrative</span></span></label>
+            </div>
+            <p class="opt-group" id="og-facial">Facial Rituals</p>
+            <div class="opts opts--treat" role="presentation">
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="The Signature Facial"><span class="opt__img"><img src="assets/img/t-signature-facial-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">The Signature Facial</span><span class="opt__meta">c. 60 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Hydrating Facial"><span class="opt__img"><img src="assets/img/t-hydrating-facial-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Hydrating Facial</span><span class="opt__meta">c. 50 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Botanical Facial"><span class="opt__img"><img src="assets/img/t-botanical-facial-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Botanical Facial</span><span class="opt__meta">c. 45 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Facial Massage"><span class="opt__img"><img src="assets/img/t-facial-massage-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Facial Massage</span><span class="opt__meta">c. 30 min · illustrative</span></span></label>
+            </div>
+            <p class="opt-group" id="og-wellness">Wellness Experiences</p>
+            <div class="opts opts--treat" role="presentation">
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Couples Experience"><span class="opt__img"><img src="assets/img/t-couples-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Couples Experience</span><span class="opt__meta">c. 90 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Full Body Ritual"><span class="opt__img"><img src="assets/img/t-full-body-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Full Body Ritual</span><span class="opt__meta">c. 120 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Relaxation Package"><span class="opt__img"><img src="assets/img/t-relaxation-package-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Relaxation Package</span><span class="opt__meta">c. 105 min · illustrative</span></span></label>
+              <label class="opt opt--treat"><input type="radio" name="treatment" value="Private Wellness Session"><span class="opt__img"><img src="assets/img/t-private-session-800.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Private Wellness Session</span><span class="opt__meta">c. 90 min · illustrative</span></span></label>
+            </div>
+            <p class="opt-group">Still deciding?</p>
+            <div class="opts opts--treat">
+              <label class="opt opt--treat opt--other"><input type="radio" name="treatment" value="Other / Not Sure Yet"><span class="opt__img opt__img--icon"><svg aria-hidden="true"><use href="#b-leaf"/></svg></span><span class="opt__text"><span class="opt__name">Other / Not Sure Yet</span><span class="opt__meta">The spa can help you choose</span></span></label>
+            </div>
+            <p class="field-error" data-error="treatment" role="alert"></p>
+          </fieldset>
+
+          <fieldset class="step" data-step="1" hidden>
+            <legend class="step__title"><span>02</span>Choose your experience</legend>
+            <div class="opts opts--three">
+              <label class="opt opt--card"><input type="radio" name="experience" value="Individual appointment"><svg class="opt__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 42V24a10 10 0 0 1 20 0v18"/></svg><span class="opt__name">Individual appointment</span><span class="opt__meta">Time for one</span></label>
+              <label class="opt opt--card"><input type="radio" name="experience" value="Couples appointment"><svg class="opt__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 42V26a8 8 0 0 1 16 0v16M27 42V26a8 8 0 0 1 16 0v16"/></svg><span class="opt__name">Couples appointment</span><span class="opt__meta">Side by side, for two</span></label>
+              <label class="opt opt--card"><input type="radio" name="experience" value="Not sure yet"><svg class="opt__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42V14m0 8c-6-1-9-6-8-11 6 1 9 6 8 11Zm0 9c6-1 9-6 8-11-6 1-9 6-8 11Z"/></svg><span class="opt__name">Not sure yet</span><span class="opt__meta">Decide with the spa</span></label>
+            </div>
+            <p class="step__note">Couples appointments depend on what the spa can arrange. It will confirm what is possible when it replies.</p>
+            <p class="field-error" data-error="experience" role="alert"></p>
+          </fieldset>
+
+          <fieldset class="step" data-step="2" hidden>
+            <legend class="step__title"><span>03</span>Choose a therapist</legend>
+            <div class="opts opts--therapist">
+              <label class="opt opt--person"><input type="radio" name="therapist" value="No preference"><span class="opt__avatar opt__avatar--icon"><svg aria-hidden="true"><use href="#b-sprig"/></svg></span><span class="opt__text"><span class="opt__name">No preference</span><span class="opt__meta">Matched by the spa</span></span></label>
+              <label class="opt opt--person"><input type="radio" name="therapist" value="Elin Marsh"><span class="opt__avatar"><img src="assets/img/th-1-800.webp" width="64" height="64" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Elin Marsh</span><span class="opt__meta">Facial rituals · concept profile</span></span></label>
+              <label class="opt opt--person"><input type="radio" name="therapist" value="Jonah Reyes"><span class="opt__avatar"><img src="assets/img/th-2-800.webp" width="64" height="64" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Jonah Reyes</span><span class="opt__meta">Deep tissue &amp; hot stone · concept profile</span></span></label>
+              <label class="opt opt--person"><input type="radio" name="therapist" value="Sana Idris"><span class="opt__avatar"><img src="assets/img/th-3-800.webp" width="64" height="64" alt="" loading="lazy" decoding="async"></span><span class="opt__text"><span class="opt__name">Sana Idris</span><span class="opt__meta">Aromatherapy &amp; body rituals · concept profile</span></span></label>
+            </div>
+            <p class="step__note">These therapists are fictional profiles created for this concept.</p>
+            <p class="field-error" data-error="therapist" role="alert"></p>
+          </fieldset>
+
+          <fieldset class="step" data-step="3" hidden>
+            <legend class="step__title"><span>04</span>Select a preferred date</legend>
+            <div class="calendar" id="calendar">
+              <div class="calendar__head">
+                <button class="calendar__nav" type="button" id="cal-prev" aria-label="Previous month"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+                <p class="calendar__month" id="cal-month" aria-live="polite"></p>
+                <button class="calendar__nav" type="button" id="cal-next" aria-label="Next month"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+              <table class="calendar__grid" role="grid" aria-labelledby="cal-month">
+                <thead>
+                  <tr><th scope="col" abbr="Monday">Mo</th><th scope="col" abbr="Tuesday">Tu</th><th scope="col" abbr="Wednesday">We</th><th scope="col" abbr="Thursday">Th</th><th scope="col" abbr="Friday">Fr</th><th scope="col" abbr="Saturday">Sa</th><th scope="col" abbr="Sunday">Su</th></tr>
+                </thead>
+                <tbody id="cal-body"></tbody>
+              </table>
+              <p class="calendar__legend" aria-hidden="true"><span class="lg lg--today"></span>Today <span class="lg lg--sel"></span>Selected <span class="lg lg--off"></span>Past</p>
+            </div>
+            <p class="calendar__chosen" id="cal-selected" aria-live="polite">No date selected yet.</p>
+            <p class="step__note step__note--key">Your selected date is a preferred date. The spa will confirm the appointment after reviewing your request.</p>
+            <p class="field-error" data-error="date" role="alert"></p>
+          </fieldset>
+
+          <fieldset class="step" data-step="4" hidden>
+            <legend class="step__title"><span>05</span>Select a preferred time</legend>
+            <div class="opts opts--four">
+              <label class="opt opt--card opt--time"><input type="radio" name="time" value="Morning"><span class="opt__name">Morning</span><span class="opt__meta">Earlier in the day</span></label>
+              <label class="opt opt--card opt--time"><input type="radio" name="time" value="Late Morning"><span class="opt__name">Late Morning</span><span class="opt__meta">Towards midday</span></label>
+              <label class="opt opt--card opt--time"><input type="radio" name="time" value="Afternoon"><span class="opt__name">Afternoon</span><span class="opt__meta">After lunch</span></label>
+              <label class="opt opt--card opt--time"><input type="radio" name="time" value="Flexible"><span class="opt__name">Flexible</span><span class="opt__meta">Any time that suits the spa</span></label>
+            </div>
+            <p class="step__note">These are preferences, not live time slots. The final time is subject to confirmation by the spa.</p>
+            <p class="field-error" data-error="time" role="alert"></p>
+          </fieldset>
+
+          <fieldset class="step" data-step="5" hidden>
+            <legend class="step__title"><span>06</span>Your details</legend>
+            <div class="fields">
+              <div class="field">
+                <label for="f-name">Full name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required>
+                <p class="field-error" data-error="name" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email address</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+                <p class="field-error" data-error="email" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone / WhatsApp</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="phone-hint" required>
+                <p class="field-hint" id="phone-hint">Include your country code, e.g. +44 7700 900000.</p>
+                <p class="field-error" data-error="phone" role="alert"></p>
+              </div>
+              <fieldset class="field field--chips">
+                <legend>Massage pressure <span>optional</span></legend>
+                <div class="chips">
+                  <label class="chip"><input type="radio" name="pressure" value="Light"><span>Light</span></label>
+                  <label class="chip"><input type="radio" name="pressure" value="Medium"><span>Medium</span></label>
+                  <label class="chip"><input type="radio" name="pressure" value="Firm"><span>Firm</span></label>
+                  <label class="chip"><input type="radio" name="pressure" value="No preference"><span>No preference</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="field field--chips">
+                <legend>Scent <span>optional</span></legend>
+                <div class="chips">
+                  <label class="chip"><input type="radio" name="scent" value="Unscented"><span>Unscented</span></label>
+                  <label class="chip"><input type="radio" name="scent" value="Light botanical"><span>Light botanical</span></label>
+                  <label class="chip"><input type="radio" name="scent" value="No preference"><span>No preference</span></label>
+                </div>
+              </fieldset>
+              <div class="field field--wide">
+                <label for="f-requests">Special requests <span>optional</span></label>
+                <textarea id="f-requests" name="requests" rows="4" maxlength="600" aria-describedby="requests-hint"></textarea>
+                <p class="field-hint" id="requests-hint">For example, a preferred therapist gender or anything that would help you feel at ease. Please don’t include detailed medical information. If the spa needs any, it will ask directly.</p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="step" data-step="6" hidden>
+            <legend class="step__title"><span>07</span>Review your request</legend>
+            <dl class="summary" id="summary"></dl>
+            <label class="ack"><input type="checkbox" name="ack" id="f-ack"><span>I understand this is a request, not a confirmed appointment. The spa will reply to confirm a date and time or suggest alternatives.</span></label>
+            <p class="field-error" data-error="ack" role="alert"></p>
+          </fieldset>
+
+          <div class="result" id="result" tabindex="-1" hidden>
+            <p class="result__badge">Request prepared · not yet sent or confirmed</p>
+            <h3 class="result__title">Your request is <em>ready to send.</em></h3>
+            <p>Send it to the spa by WhatsApp or email, or copy the summary to send another way. Your appointment is not confirmed until the spa replies to you.</p>
+            <pre class="result__text" id="result-text"></pre>
+            <div class="result__actions">
+              <a class="btn" id="send-wa" target="_blank" rel="noopener">Send via WhatsApp</a>
+              <a class="btn btn--ghost" id="send-mail">Send via Email</a>
+              <button class="btn btn--ghost" type="button" id="copy-req">Copy Summary</button>
+            </div>
+            <p class="result__status" id="result-status" role="status" aria-live="polite"></p>
+            <div class="result__more">
+              <button class="link link--small" type="button" id="edit-again">Edit my request</button>
+              <button class="link link--small" type="button" id="new-req">Start a new request</button>
+            </div>
+          </div>
+
+          <div class="booker-nav" id="booker-nav">
+            <button class="link" type="button" id="btn-back">Back</button>
+            <button class="btn" type="button" id="btn-next">Continue <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <button class="btn" type="submit" id="btn-submit" hidden>Request Appointment</button>
+          </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RITUALS ============ -->
+    <section class="rituals section" id="rituals" aria-labelledby="rituals-title">
+      <div class="rituals__head">
+        <p class="mark mark--light" data-reveal><span class="mark__num">v</span><span class="mark__rule" aria-hidden="true"></span>Wellness Rituals</p>
+        <h2 class="h2" id="rituals-title" data-reveal>Curated rituals for <em>slower days.</em></h2>
+        <p class="rituals__lede" data-reveal>Four pairings of treatments, imagined as concept experiences. Choose one to start a request with its details filled in.</p>
+        <div class="ritual-tabs" role="tablist" aria-label="Wellness rituals">
+
+            <button class="ritual-tab" type="button" role="tab" id="tab-slow-morning" aria-controls="ritual-slow-morning" aria-selected="true"><span>i.</span>The Slow Morning</button>
+            <button class="ritual-tab" type="button" role="tab" id="tab-botanical-reset" aria-controls="ritual-botanical-reset" aria-selected="false" tabindex="-1"><span>ii.</span>The Botanical Reset</button>
+            <button class="ritual-tab" type="button" role="tab" id="tab-couples-escape" aria-controls="ritual-couples-escape" aria-selected="false" tabindex="-1"><span>iii.</span>The Couples Escape</button>
+            <button class="ritual-tab" type="button" role="tab" id="tab-complete-unwind" aria-controls="ritual-complete-unwind" aria-selected="false" tabindex="-1"><span>iv.</span>The Complete Unwind</button>
+        </div>
+        <svg class="botanic rituals__bot" aria-hidden="true"><use href="#b-fern"/></svg>
+      </div>
+      <div class="rituals__panels">
+
+          <article class="ritual" id="ritual-slow-morning" role="tabpanel" aria-labelledby="tab-slow-morning" tabindex="0">
+            <figure class="ritual__img">
+              <img src="assets/img/pkg-morning-800.webp" srcset="assets/img/pkg-morning-800.webp 800w, assets/img/pkg-morning-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 34vw" width="800" height="1200" alt="Reed diffuser, candles and a rolled white towel with a sprig of green leaves." loading="lazy" decoding="async">
+            </figure>
+            <div class="ritual__body">
+              <p class="ritual__num">Ritual i · concept experience</p>
+              <h3 class="ritual__name">The Slow Morning</h3>
+              <p class="ritual__desc">A gentle start to the day: an aromatherapy massage, a pause for tea, then a hydrating facial.</p>
+              <p class="ritual__label">Includes</p>
+              <ul class="ritual__list"><li>Aromatherapy Massage</li><li>Hydrating Facial</li><li>Quiet time to rest between</li></ul>
+              <p class="ritual__dur">About 2 hours <span>· illustrative</span></p>
+              <a class="btn btn--light" href="#booking" data-book-ritual="The Slow Morning" data-ritual-treatment="Aromatherapy Massage">Request This Ritual <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="ritual" id="ritual-botanical-reset" role="tabpanel" aria-labelledby="tab-botanical-reset" tabindex="0">
+            <figure class="ritual__img">
+              <img src="assets/img/pkg-botanical-800.webp" srcset="assets/img/pkg-botanical-800.webp 800w, assets/img/pkg-botanical-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 34vw" width="800" height="686" alt="A white bowl of salt and flower petals beside bare feet resting on a rattan mat." loading="lazy" decoding="async">
+            </figure>
+            <div class="ritual__body">
+              <p class="ritual__num">Ritual ii · concept experience</p>
+              <h3 class="ritual__name">The Botanical Reset</h3>
+              <p class="ritual__desc">Exfoliation, a warm linen wrap and a plant-based facial, for feeling renewed from head to toe.</p>
+              <p class="ritual__label">Includes</p>
+              <ul class="ritual__list"><li>Body Scrub</li><li>Body Wrap</li><li>Botanical Facial</li></ul>
+              <p class="ritual__dur">About 2½ hours <span>· illustrative</span></p>
+              <a class="btn btn--light" href="#booking" data-book-ritual="The Botanical Reset" data-ritual-treatment="Body Scrub">Request This Ritual <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="ritual" id="ritual-couples-escape" role="tabpanel" aria-labelledby="tab-couples-escape" tabindex="0">
+            <figure class="ritual__img">
+              <img src="assets/img/pkg-couples-800.webp" srcset="assets/img/pkg-couples-800.webp 800w, assets/img/pkg-couples-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 34vw" width="800" height="599" alt="A stone bath scattered with red petals and marigolds, with rolled towels and oils on a tray." loading="lazy" decoding="async">
+            </figure>
+            <div class="ritual__body">
+              <p class="ritual__num">Ritual iii · concept experience</p>
+              <h3 class="ritual__name">The Couples Escape</h3>
+              <p class="ritual__desc">Two people, side by side: a relaxation massage each, then a facial massage at the same unhurried pace.</p>
+              <p class="ritual__label">Includes</p>
+              <ul class="ritual__list"><li>Couples Experience</li><li>Facial Massage for two</li><li>Tea together afterwards</li></ul>
+              <p class="ritual__dur">About 2 hours <span>· illustrative</span></p>
+              <a class="btn btn--light" href="#booking" data-book-ritual="The Couples Escape" data-ritual-treatment="Couples Experience" data-ritual-experience="Couples appointment">Request This Ritual <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="ritual" id="ritual-complete-unwind" role="tabpanel" aria-labelledby="tab-complete-unwind" tabindex="0">
+            <figure class="ritual__img">
+              <img src="assets/img/pkg-unwind-800.webp" srcset="assets/img/pkg-unwind-800.webp 800w, assets/img/pkg-unwind-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 34vw" width="800" height="499" alt="A row of round outdoor baths among green plants." loading="lazy" decoding="async">
+            </figure>
+            <div class="ritual__body">
+              <p class="ritual__num">Ritual iv · concept experience</p>
+              <h3 class="ritual__name">The Complete Unwind</h3>
+              <p class="ritual__desc">The longest ritual: warm herbal compresses, a hot stone massage and a facial massage, with rest between each.</p>
+              <p class="ritual__label">Includes</p>
+              <ul class="ritual__list"><li>Full Body Ritual</li><li>Hot Stone Massage</li><li>Facial Massage</li></ul>
+              <p class="ritual__dur">About 3½ hours <span>· illustrative</span></p>
+              <a class="btn btn--light" href="#booking" data-book-ritual="The Complete Unwind" data-ritual-treatment="Full Body Ritual">Request This Ritual <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+      </div>
+      <p class="fineprint fineprint--light rituals__note">Rituals are fictional examples for this concept, not services on sale. No prices are shown; durations are illustrative.</p>
+    </section>
+
+    <!-- ============ PEOPLE ============ -->
+    <section class="people section" id="people" aria-labelledby="people-title">
+      <div class="section-head">
+        <p class="mark" data-reveal><span class="mark__num">vi</span><span class="mark__rule" aria-hidden="true"></span>The People</p>
+        <h2 class="h2" id="people-title" data-reveal>The people behind <em>the experience.</em></h2>
+        <p class="section-head__lede" data-reveal>Three fictional therapist profiles, created to show how a real team might be introduced. Their names, specialties and words are invented for this concept.</p>
+      </div>
+      <div class="people__grid">
+        <article class="person" data-reveal>
+          <figure class="person__img person__img--arch"><img src="assets/img/th-1-800.webp" srcset="assets/img/th-1-800.webp 800w, assets/img/th-1-1600.webp 1600w" sizes="(max-width: 820px) 90vw, 30vw" width="800" height="1000" alt="Portrait of a smiling woman in a soft white top, standing by white shutters." loading="lazy" decoding="async"></figure>
+          <p class="person__tag">Concept profile</p>
+          <h3 class="person__name">Elin Marsh</h3>
+          <p class="person__spec">Facial rituals</p>
+          <p class="person__intro">Elin likes a treatment room to feel like a pause in the day. Her sessions begin with a short conversation about how your skin feels and how much you’d like to talk, which is often not at all.</p>
+          <a class="link link--small" href="#booking" data-book-therapist="Elin Marsh">Request Elin</a>
+        </article>
+        <article class="person person--offset" data-reveal>
+          <figure class="person__img person__img--pill"><img src="assets/img/th-2-800.webp" srcset="assets/img/th-2-800.webp 800w, assets/img/th-2-1600.webp 1600w" sizes="(max-width: 820px) 90vw, 30vw" width="800" height="999" alt="Portrait of a man in a pale knit polo standing with arms folded in front of trees." loading="lazy" decoding="async"></figure>
+          <p class="person__tag">Concept profile</p>
+          <h3 class="person__name">Jonah Reyes</h3>
+          <p class="person__spec">Deep tissue &amp; hot stone</p>
+          <p class="person__intro">Jonah checks in on pressure early and often. His is the profile for guests who prefer firmer work, delivered slowly and without fuss, followed by plenty of time to rest.</p>
+          <a class="link link--small" href="#booking" data-book-therapist="Jonah Reyes">Request Jonah</a>
+        </article>
+        <article class="person" data-reveal>
+          <figure class="person__img person__img--soft"><img src="assets/img/th-3-800.webp" srcset="assets/img/th-3-800.webp 800w, assets/img/th-3-1600.webp 1600w" sizes="(max-width: 820px) 90vw, 30vw" width="800" height="1067" alt="Portrait of a woman with her hair tied back, resting her chin on her hand beside green leaves." loading="lazy" decoding="async"></figure>
+          <p class="person__tag">Concept profile</p>
+          <h3 class="person__name">Sana Idris</h3>
+          <p class="person__spec">Aromatherapy &amp; body rituals</p>
+          <p class="person__intro">Sana brings a love of botanicals to body treatments: oils chosen together, warm linen, and a pace that never feels rushed from the first minute to the last.</p>
+          <a class="link link--small" href="#booking" data-book-therapist="Sana Idris">Request Sana</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ THE SPACE ============ -->
+    <section class="space section" id="space" aria-labelledby="space-title">
+      <div class="section-head space__head">
+        <p class="mark" data-reveal><span class="mark__num">vii</span><span class="mark__rule" aria-hidden="true"></span>The Space</p>
+        <h2 class="h2" id="space-title" data-reveal>Stone, water, <em>linen and light.</em></h2>
+        <p class="section-head__lede" data-reveal>A gallery of the textures and details this concept is built around. Select any image to see it larger.</p>
+      </div>
+      <ul class="space__grid" id="space-grid">
+
+          <li class="space__item space__item--tall" data-reveal-img>
+            <button class="space__btn" type="button" data-index="0" data-title="Treatment room" data-caption="Linen, low light and a quiet bed." data-full="assets/img/g-room-1600.webp" aria-label="Enlarge: Treatment room">
+              <img src="assets/img/g-room-800.webp" srcset="assets/img/g-room-800.webp 800w, assets/img/g-room-1600.webp 1600w" sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 25vw" width="800" height="1200" alt="A made treatment bed with a woven throw in a softly lit room with tall windows." loading="lazy" decoding="async">
+            </button>
+            <p class="space__cap"><b>Treatment room</b> Linen, low light and a quiet bed.</p>
+          </li>
+          <li class="space__item space__item--wide" data-reveal-img>
+            <button class="space__btn" type="button" data-index="1" data-title="Stone & water" data-caption="Loungers beside a still indoor pool." data-full="assets/img/g-pool-1600.webp" aria-label="Enlarge: Stone and water">
+              <img src="assets/img/g-pool-800.webp" srcset="assets/img/g-pool-800.webp 800w, assets/img/g-pool-1600.webp 1600w" sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 25vw" width="800" height="533" alt="Cushioned timber loungers beside a still indoor pool with dark stone walls." loading="lazy" decoding="async">
+            </button>
+            <p class="space__cap"><b>Stone &amp; water</b> Loungers beside a still indoor pool.</p>
+          </li>
+          <li class="space__item space__item--tall" data-reveal-img>
+            <button class="space__btn" type="button" data-index="2" data-title="Light through leaves" data-caption="Monstera shadows on a timber table." data-full="assets/img/g-leaf-1600.webp" aria-label="Enlarge: Light through leaves">
+              <img src="assets/img/g-leaf-800.webp" srcset="assets/img/g-leaf-800.webp 800w, assets/img/g-leaf-1600.webp 1600w" sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 25vw" width="800" height="1200" alt="A monstera plant on a timber table casting leaf shadows on a pale wall." loading="lazy" decoding="async">
+            </button>
+            <p class="space__cap"><b>Light through leaves</b> Monstera shadows on a timber table.</p>
+          </li>
+          <li class="space__item space__item--wide" data-reveal-img>
+            <button class="space__btn" type="button" data-index="3" data-title="Bamboo spout" data-caption="Water running into a stone basin." data-full="assets/img/g-bamboo-1600.webp" aria-label="Enlarge: Bamboo spout">
+              <img src="assets/img/g-bamboo-800.webp" srcset="assets/img/g-bamboo-800.webp 800w, assets/img/g-bamboo-1600.webp 1600w" sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 25vw" width="800" height="450" alt="Water flowing from a bamboo spout into a mossy stone basin with a wooden ladle." loading="lazy" decoding="async">
+            </button>
+            <p class="space__cap"><b>Bamboo spout</b> Water running into a stone basin.</p>
+          </li>
+          <li class="space__item space__item--tall" data-reveal-img>
+            <button class="space__btn" type="button" data-index="4" data-title="Preparations" data-caption="Folded towels on a timber stool." data-full="assets/img/g-towels-1600.webp" aria-label="Enlarge: Preparations">
+              <img src="assets/img/g-towels-800.webp" srcset="assets/img/g-towels-800.webp 800w, assets/img/g-towels-1600.webp 1600w" sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 25vw" width="800" height="1200" alt="Rolled and folded white towels on a small timber stool." loading="lazy" decoding="async">
+            </button>
+            <p class="space__cap"><b>Preparations</b> Folded towels on a timber stool.</p>
+          </li>
+          <li class="space__item space__item--wide" data-reveal-img>
+            <button class="space__btn" type="button" data-index="5" data-title="Water wall" data-caption="A cascade along textured stone." data-full="assets/img/g-wall-1600.webp" aria-label="Enlarge: Water wall">
+              <img src="assets/img/g-wall-800.webp" srcset="assets/img/g-wall-800.webp 800w, assets/img/g-wall-1600.webp 1600w" sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 25vw" width="800" height="533" alt="A thin cascade running down a textured stone wall into a pool, with a blue planter." loading="lazy" decoding="async">
+            </button>
+            <p class="space__cap"><b>Water wall</b> A cascade along textured stone.</p>
+          </li>
+          <li class="space__item space__item--tall" data-reveal-img>
+            <button class="space__btn" type="button" data-index="6" data-title="Botanical oil" data-caption="An amber bottle in afternoon light." data-full="assets/img/g-oil-1600.webp" aria-label="Enlarge: Botanical oil">
+              <img src="assets/img/g-oil-800.webp" srcset="assets/img/g-oil-800.webp 800w, assets/img/g-oil-1600.webp 1600w" sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 25vw" width="800" height="1221" alt="An amber dropper bottle on a turned wooden stand with palm-leaf shadows." loading="lazy" decoding="async">
+            </button>
+            <p class="space__cap"><b>Botanical oil</b> An amber bottle in afternoon light.</p>
+          </li>
+          <li class="space__item" data-reveal-img>
+            <button class="space__btn" type="button" data-index="7" data-title="Warm stones" data-caption="Smooth basalt in a woven basket." data-full="assets/img/g-stones-1600.webp" aria-label="Enlarge: Warm stones">
+              <img src="assets/img/g-stones-800.webp" srcset="assets/img/g-stones-800.webp 800w, assets/img/g-stones-1600.webp 1600w" sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 25vw" width="800" height="533" alt="Smooth dark stones and a pink petal in a woven basket." loading="lazy" decoding="async">
+            </button>
+            <p class="space__cap"><b>Warm stones</b> Smooth basalt in a woven basket.</p>
+          </li>
+          <li class="space__item" data-reveal-img>
+            <button class="space__btn" type="button" data-index="8" data-title="Garden basin" data-caption="Stone among planted green." data-full="assets/img/g-basin-1600.webp" aria-label="Enlarge: Garden basin">
+              <img src="assets/img/g-basin-800.webp" srcset="assets/img/g-basin-800.webp 800w, assets/img/g-basin-1600.webp 1600w" sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 25vw" width="800" height="1200" alt="A small stone basin in a densely planted garden with gravel paths." loading="lazy" decoding="async">
+            </button>
+            <p class="space__cap"><b>Garden basin</b> Stone among planted green.</p>
+          </li>
+      </ul>
+      <p class="fineprint space__note">Illustrative stock photography from different photographers and places, not a single real venue. See photo credits in the footer.</p>
+    </section>
+
+    <!-- ============ NOTES ============ -->
+    <section class="notes section" id="notes" aria-labelledby="notes-title">
+      <div class="section-head section-head--center">
+        <p class="mark" data-reveal><span class="mark__num">viii</span><span class="mark__rule" aria-hidden="true"></span>Wellness Notes</p>
+        <h2 class="h2" id="notes-title" data-reveal>A few quiet <em>thoughts on rest.</em></h2>
+      </div>
+      <div class="notes__grid">
+        <article class="note" data-reveal>
+          <svg class="botanic note__bot" aria-hidden="true"><use href="#b-sprig"/></svg>
+          <p class="note__num">Note i</p>
+          <h3 class="note__title">Creating time for rest</h3>
+          <p>Rest rarely arrives on its own. It helps to put it in the diary like any other appointment, even if it is only an hour. Protecting that time, with the phone off and nothing planned straight after, is often what makes it feel restful at all.</p>
+        </article>
+        <article class="note" data-reveal>
+          <svg class="botanic note__bot" aria-hidden="true"><use href="#b-leaf"/></svg>
+          <p class="note__num">Note ii</p>
+          <h3 class="note__title">What to expect during a massage</h3>
+          <p>A therapist will usually ask about pressure, any areas to focus on or avoid, and how much you would like to talk. You are always welcome to say if something feels too firm, too light or simply not right. A good session adjusts as it goes.</p>
+        </article>
+        <article class="note" data-reveal>
+          <svg class="botanic note__bot" aria-hidden="true"><use href="#b-reeds"/></svg>
+          <p class="note__num">Note iii</p>
+          <h3 class="note__title">Preparing for a spa appointment</h3>
+          <p>Leave a little time to spare, eat something light beforehand and wear comfortable clothes. If you have a health condition, are pregnant or are unsure whether a treatment suits you, check with your doctor and mention it when the spa contacts you.</p>
+        </article>
+        <article class="note" data-reveal>
+          <svg class="botanic note__bot" aria-hidden="true"><use href="#b-fern"/></svg>
+          <p class="note__num">Note iv</p>
+          <h3 class="note__title">Simple ways to unwind after a busy day</h3>
+          <p>Small things add up: a warm shower, a slow cup of tea, ten minutes outside, a few long breaths before bed. None of them needs a spa, and each is a small way of returning to yourself.</p>
+        </article>
+      </div>
+      <p class="fineprint notes__note">These notes are general wellbeing ideas, not medical advice.</p>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="faq__head">
+        <p class="mark" data-reveal><span class="mark__num">ix</span><span class="mark__rule" aria-hidden="true"></span>Questions</p>
+        <h2 class="h2" id="faq-title" data-reveal>Before you <em>request.</em></h2>
+        <p class="section-head__lede" data-reveal>Honest answers about how requests work for this concept spa.</p>
+        <svg class="botanic faq__bot" aria-hidden="true"><use href="#b-leaf"/></svg>
+      </div>
+      <div class="faq__list">
+
+        <div class="acc" data-reveal>
+          <h3 class="acc__h"><button class="acc__btn" type="button" id="acc-1-btn" aria-expanded="false" aria-controls="acc-1"><span class="acc__q">How do I request an appointment?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-1" role="region" aria-labelledby="acc-1-btn"><div class="acc__inner"><p>Use the request form on this page: choose a treatment, an experience, a therapist preference, a preferred date and time, then add your details. At the end you can send the request by WhatsApp or email, or copy it to send another way.</p></div></div>
+        </div>
+        <div class="acc" data-reveal>
+          <h3 class="acc__h"><button class="acc__btn" type="button" id="acc-2-btn" aria-expanded="false" aria-controls="acc-2"><span class="acc__q">Can I choose a preferred therapist?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-2" role="region" aria-labelledby="acc-2-btn"><div class="acc__inner"><p>Yes. Pick one of the concept therapist profiles or choose “No preference”. Your choice is a preference. The spa will confirm who is available when it replies.</p></div></div>
+        </div>
+        <div class="acc" data-reveal>
+          <h3 class="acc__h"><button class="acc__btn" type="button" id="acc-3-btn" aria-expanded="false" aria-controls="acc-3"><span class="acc__q">Can I book a couples experience?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-3" role="region" aria-labelledby="acc-3-btn"><div class="acc__inner"><p>You can request one. Choose the Couples Experience or The Couples Escape ritual and select “Couples appointment”. Whether it can be arranged on your preferred date is for the spa to confirm.</p></div></div>
+        </div>
+        <div class="acc" data-reveal>
+          <h3 class="acc__h"><button class="acc__btn" type="button" id="acc-4-btn" aria-expanded="false" aria-controls="acc-4"><span class="acc__q">How does appointment confirmation work?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-4" role="region" aria-labelledby="acc-4-btn"><div class="acc__inner"><p>Completing the form prepares a request; it does not book anything automatically. No live booking system is connected to this concept. The spa reviews each request and replies to confirm a date and time, or to suggest alternatives.</p></div></div>
+        </div>
+        <div class="acc" data-reveal>
+          <h3 class="acc__h"><button class="acc__btn" type="button" id="acc-5-btn" aria-expanded="false" aria-controls="acc-5"><span class="acc__q">What should I know before my treatment?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-5" role="region" aria-labelledby="acc-5-btn"><div class="acc__inner"><p>Leaving a little time to spare and wearing comfortable clothing usually helps. If you have a health condition, are pregnant or are unsure whether a treatment is right for you, speak to your doctor first and mention it when the spa contacts you.</p></div></div>
+        </div>
+        <div class="acc" data-reveal>
+          <h3 class="acc__h"><button class="acc__btn" type="button" id="acc-6-btn" aria-expanded="false" aria-controls="acc-6"><span class="acc__q">Can I request a particular treatment?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-6" role="region" aria-labelledby="acc-6-btn"><div class="acc__inner"><p>Yes. Use “Book This Treatment” on any treatment, or choose it in the first step of the request. If you are not sure, choose “Other / Not Sure Yet” and describe what you are looking for under special requests.</p></div></div>
+        </div>
+        <div class="acc" data-reveal>
+          <h3 class="acc__h"><button class="acc__btn" type="button" id="acc-7-btn" aria-expanded="false" aria-controls="acc-7"><span class="acc__q">Can I change my preferred date?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-7" role="region" aria-labelledby="acc-7-btn"><div class="acc__inner"><p>Before sending, use the Edit buttons on the review step. After sending, reply to the spa’s message with your new preference. Nothing is fixed until the spa confirms.</p></div></div>
+        </div>
+        <div class="acc" data-reveal>
+          <h3 class="acc__h"><button class="acc__btn" type="button" id="acc-8-btn" aria-expanded="false" aria-controls="acc-8"><span class="acc__q">What happens after I submit a booking request?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-8" role="region" aria-labelledby="acc-8-btn"><div class="acc__inner"><p>Your request opens in WhatsApp or your email app, ready for you to send, or you can copy it. Once it is sent, the spa replies directly. This concept does not set response times, cancellation terms or deposits; those would come from the spa itself.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final" aria-labelledby="final-title">
+      <figure class="final__bg" data-parallax>
+        <img src="assets/img/final-1200.webp" srcset="assets/img/final-1200.webp 1200w, assets/img/final-2400.webp 2400w" sizes="100vw" width="1200" height="1687" alt="Open timber doors onto a quiet terrace with two chairs, overlooking green hills under a blue sky." loading="lazy" decoding="async">
+      </figure>
+      <div class="final__panel" data-reveal>
+        <svg class="botanic final__bot" aria-hidden="true"><use href="#b-sprig"/></svg>
+        <h2 class="final__title" id="final-title">Leave a little room <em>for you.</em></h2>
+        <p>Your next moment of calm starts with a simple request.</p>
+        <a class="btn" href="#booking">Request Your Appointment <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="wordmark wordmark--light" href="#top" aria-label="The Stillhouse, back to top">
+          <svg class="wordmark__mark" aria-hidden="true"><use href="#i-mark"/></svg>
+          <span class="wordmark__text"><span class="wordmark__the">The</span> Stillhouse<span class="wordmark__sub">Spa &amp; Wellness</span></span>
+        </a>
+        <p class="footer__statement">A quieter kind of luxury: thoughtful treatments, botanical rituals and time to slow down.</p>
+        <a class="btn btn--light btn--small" href="#booking">Request an Appointment</a>
+      </div>
+      <nav class="footer__col" aria-label="Explore">
+        <p class="footer__label">Explore</p>
+        <ul>
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#experience">The Experience</a></li>
+          <li><a href="#rituals">Rituals</a></li>
+          <li><a href="#people">Therapists</a></li>
+          <li><a href="#space">The Space</a></li>
+          <li><a href="#notes">Wellness Notes</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Treatments">
+        <p class="footer__label">Treatments</p>
+        <ul>
+          <li><a href="#treatments" data-open-treatment="relaxation-massage">Relaxation Massage</a></li>
+          <li><a href="#treatments" data-open-treatment="hot-stone-massage">Hot Stone Massage</a></li>
+          <li><a href="#treatments" data-open-treatment="signature-facial">The Signature Facial</a></li>
+          <li><a href="#treatments" data-open-treatment="couples-experience">Couples Experience</a></li>
+          <li><a href="#treatments" data-open-treatment="full-body-ritual">Full Body Ritual</a></li>
+          <li><a href="#booking">Book an appointment</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <p class="footer__label">Contact</p>
+        <ul class="footer__contact">
+          <li><span>WhatsApp</span><span data-config="whatsappDisplay"></span></li>
+          <li><span>Email</span><span data-config="contactEmail"></span></li>
+          <li><span>Address</span><span data-config="address"></span></li>
+          <li><span>Hours</span><span data-config="hours"></span></li>
+        </ul>
+        <p class="footer__label footer__label--gap">Social</p>
+        <ul class="footer__contact">
+          <li><span>Instagram</span><span data-config="instagram"></span></li>
+          <li><span>Facebook</span><span data-config="facebook"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__disclosure">The Stillhouse is a fictional spa and wellness brand, designed by Compass Digital as a portfolio concept. It is not an operating business. Therapists, treatments, rituals and durations are illustrative. No prices, availability, reviews or credentials are claimed, and submitting the form does not book an appointment.</p>
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <p>All photographs are from <a href="https://unsplash.com" rel="noopener">Unsplash</a>, used under the Unsplash License: Agnieszka Stankiewicz, alan caishan, Adrian Motroc, Ali Mucci, Anna Keibalo, Antonio Araujo, Caroline Badran, Charanjeet Dhiman, Daniel Scicchitano, Doan Anh, ekaterina shishina, Ernest Flowers, Ernesto Samaniego, Jakub Klucký, Jared Rice, Jason Briscoe, Jayne Harris, joey richle, Jonathan Borba, Kadarius Seegars, Katherine Hanlon, kimia kazemi, Massage a Domicile, Mediamodifier, Naoki Suzuki, PLANTADEA, Raajit Sharma, Sherzod Gulomov, Simon HUMLER, Simon Hurry, sophie peng, Stephen Pontes, Tatyana Rubleva, Taylor Heery, Tessa Edmiston, visualsofdana and ☀️Shine_ Photos. Full list with source links in CREDITS.md.</p>
+      </details>
+      <p class="footer__copy">© <span id="year">2026</span> The Stillhouse (concept). Designed by Compass Digital.</p>
+    </div>
+  </footer>
+
+  <!-- Treatment detail -->
+  <dialog class="tr-dialog" id="tr-dialog" aria-labelledby="trd-name">
+    <div class="tr-dialog__inner">
+      <figure class="tr-dialog__img"><img id="trd-img" src="" alt=""></figure>
+      <div class="tr-dialog__body">
+        <p class="tr-dialog__cat" id="trd-cat"></p>
+        <h2 class="tr-dialog__name" id="trd-name"></h2>
+        <p class="tr-dialog__meta"><span id="trd-dur"></span><span id="trd-price"></span></p>
+        <p class="tr-dialog__desc" id="trd-desc"></p>
+        <p class="tr-dialog__label">What to expect</p>
+        <ul class="tr-dialog__list" id="trd-expect"></ul>
+        <p class="tr-dialog__label">Suited to</p>
+        <p id="trd-suited"></p>
+        <div class="tr-dialog__actions">
+          <a class="btn" href="#booking" id="trd-book">Book This Treatment <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <button class="link" type="button" data-close>Close</button>
+        </div>
+        <p class="fineprint">Illustrative information for a fictional spa concept. Not medical advice and not a promise of results.</p>
+      </div>
+      <button class="dialog-close" type="button" data-close aria-label="Close treatment details"><span aria-hidden="true"></span></button>
+    </div>
+  </dialog>
+
+  <!-- Gallery lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <figure class="lightbox__fig">
+      <img id="lb-img" src="" alt="">
+      <figcaption><span class="lightbox__count" id="lb-count"></span><b id="lb-title"></b> <span id="lb-cap"></span></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" id="lb-prev" aria-label="Previous image"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button class="lightbox__nav lightbox__nav--next" type="button" id="lb-next" aria-label="Next image"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button class="dialog-close dialog-close--light" type="button" id="lb-close" aria-label="Close gallery"><span aria-hidden="true"></span></button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="script.js?v=1" defer></script>
+</body>
+</html>
